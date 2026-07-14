@@ -2,7 +2,7 @@
 
 **Validate your `.env` against `.env.example` — and fail loudly _before_ your app runs.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: GPLv3](https://img.shields.io/badge/License-GPLv3-blue.svg)](./LICENSE)
 [![Node >=18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](#contributing)
 [![dependencies: 0](https://img.shields.io/badge/dependencies-0-success.svg)](./package.json)
@@ -140,7 +140,7 @@ Please keep it dependency-free and covered by tests.
 
 ## License
 
-MIT © 2026 Ahmed Mahmoud (Devya) — see [LICENSE](./LICENSE).
+GPL-3.0-or-later © 2026 Ahmed Mahmoud (Devya) — see [LICENSE](./LICENSE).
 
 ---
 
