@@ -1,0 +1,12 @@
+node_modules/
+
+# Real env files — never commit secrets. (examples/.env is intentional and safe.)
+.env
+.env.*
+!.env.example
+!examples/.env
+!examples/.env.example
+
+*.log
+.DS_Store
+coverage/
